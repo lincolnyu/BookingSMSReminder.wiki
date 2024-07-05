@@ -9,23 +9,34 @@ Note, appointment event creation can be done using this Booking SMS Reminder app
 
 The UI looks like this to start with.
 
-![Screenshot_20240705-230349](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/850aac22-1999-4c59-8ab2-369193449d5e)
+![main](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/559f9836-0b8e-4579-b11b-627974ba594f)
 
 You then can click the 'Add booking' button to add an appointment event. Or you can choose to manually add the event in the Calendar app and then it's your job to make sure the event title is conformant. The 'Add booking' page looks like below.
 
+![add-booking](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/c1a19b62-7e10-4f32-822e-e17fbc95988f)
+
 In the 'Client Name' edit box. Type the name of the client. You can type a partial name, and all the clients that contain the string that you typed will be displayed in the dropdown list for you pick from instead of having to complete typing the full name. Note again only clients in the Contact of the business google account are displayed in the dropdown list.
 
-Then you can specify the date, time, and duration of the appointment, which is straightforward.
+Then you can specify the date, time, and duration of the appointment, which is straightforward. Once done, it looks something like this.
+
+![filled-add-booking](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/4a165142-ab30-4692-acd6-913d0418ec3c)
 
 After that you can click the 'Confirm and add booking' button and it will take you to the Calendar app where all the information you just specified will be properly populated in an event creation page. You usually don't need to change or add anything, unless required (for instance, to add a note or something). Then you click 'Save' button at the top. The Calendar event is just created.
+
+![calendar](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/a85a267c-068c-40f4-b033-eb57b4c8cb48)
 
 Then you can switch back to the Booking SMS Reminder app. And you click 'Back to main' button to get back to the main page. And if valid appointment events are created, again, i.e. 
 * Title started with the name of a client that is in the Contact of the business google account.
 * The Contact information provides a valid mobile phone number.
+
 And if the appointment is occurring the next day,
 Then the appointment will be shown in the Reminding List, with a checkbox at the front and the message to be sent displayed. By default, the check box is checked.
 
 However, if the upcoming appointment is invalid, like with a client that is not in the Contact or with no mobile phone provided. An error item will be shown in the reminding list. And the checkbox at the front is not checkable.
+
+The following is what the reminder list looks like with one valid item and one invalid item.
+
+![reminder](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/b583e60f-6029-45b2-8489-0de9b5454240)
 
 You can click the 'Select All' button to select all the valid checkable items, and 'Unselect All' to unselect all of them.
 
