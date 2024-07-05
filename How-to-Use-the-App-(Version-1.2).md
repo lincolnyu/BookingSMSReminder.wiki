@@ -5,7 +5,7 @@ For the SMS reminding to work, you need to
   * The title of the appointment needs to start with the full name of the client (matching that in the Contact), optionally followed by the word 'booking'. If it's followed by 'booking' you can further add more text to the title.
   * The appointment event needs to have a valid start date and time.
 
-Note, appointment event creation can be done using this Booking SMS Reminder app for the best guaranteed validity (See below).
+Note, appointment event creation can be done using this Booking SMS Reminder app for the best guaranteed validity (will be explained below).
 
 The UI looks like this to start with.
 
