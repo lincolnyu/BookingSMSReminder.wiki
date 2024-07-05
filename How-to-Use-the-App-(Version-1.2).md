@@ -23,7 +23,7 @@ Then you can specify the date, time, and duration of the appointment, which is s
 
 After that you can click the 'Confirm and add booking' button and it will take you to the Calendar app where all the information you just specified will be properly populated in an event creation page. You usually don't need to change or add anything, unless required (for instance, to add a note or something). Then you click 'Save' button at the top. The Calendar event is just created.
 
-![calendar](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/a85a267c-068c-40f4-b033-eb57b4c8cb48)
+![calendar](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/72d1ef9c-9f54-4071-aa4e-78b6a8a43f1d)
 
 Then you can switch back to the Booking SMS Reminder app. And you click 'Back to main' button to get back to the main page. And if valid appointment events are created, again, i.e. 
 * Title started with the name of a client that is in the Contact of the business google account.
