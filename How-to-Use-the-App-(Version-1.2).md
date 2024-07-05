@@ -17,7 +17,7 @@ You then can click the 'Add booking' button to add an appointment event. Or you 
 
 In the 'Client Name' edit box. Type the name of the client. You can type a partial name, and all the clients that contain the string that you typed will be displayed in the dropdown list for you pick from instead of having to complete typing the full name. Note again only clients in the Contact of the business google account are displayed in the dropdown list.
 
-Then you can specify the date, time, and duration of the appointment, which is straightforward. Once done, it looks something like this.
+Then you can specify the date, time, and duration of the appointment, which is straightforward. Once done, it looks something like this. (Personal detail masked, same below)
 
 ![filled-add-booking](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/4a165142-ab30-4692-acd6-913d0418ec3c)
 
