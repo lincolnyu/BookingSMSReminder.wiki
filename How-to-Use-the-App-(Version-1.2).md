@@ -43,3 +43,5 @@ You can click the 'Select All' button to select all the valid checkable items, a
 Then if you click 'Send Selected' button, all the checked messages will be instantly sent via SMS to the corresponding clients. Then a dialog will be shown to confirm you how many messages were sent and to whom.
 
 If the messages are sent successfully, you can open up the Message app and check and you will see the messages were sent to the recipients as expected.
+
+The app has a mechanism to not send the same reminder SMS to the same recipient twice. So, once SMS is sent, with the appointment event remaining there, when you check the reminder list, you will see the reminder item for that event marked as 'Already sent' and uncheckable. This prevents the clients from receiving duplicate messages.
