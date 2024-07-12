@@ -1,6 +1,6 @@
-This is an old version. Please refer to [[How to Use the App (Version 1.5)]] for the latest version.
+**NOTE This is an old version. Please refer to [[How to Use the App (Version 1.5)]] for the latest version.**
 
-For the SMS reminding to work, you need to 
+For the SMS reminding to work, you need to
 * Have all the clients' contact info stored in the Contacts of the business Google account.
   * The client you need to send SMS reminder to needs to have a valid mobile phone number in the contact info.
 * An appointment event is created in the Calendar of the business Google account.
