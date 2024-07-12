@@ -7,9 +7,13 @@ For the SMS reminding to work, you need to
 
 Note, appointment event creation can be and is recommended to be done using this Booking SMS Reminder app for the best guaranteed validity (will be explained below).
 
-The UI looks like this to start with. Notice there is a few existing items in the Reminder List down there.
+# Main Page
+
+The Main page looks like this. Notice there is a few existing items in the Reminder List down there.
 
 ![main](https://github.com/user-attachments/assets/82d06125-400d-48f2-a77a-f5628e140498)
+
+# Add Booking
 
 You then can click the 'Add booking' button to add an appointment event. Or you can choose to manually add the event in the Calendar app and then it's your job to make sure the event title is conformant. The uncompleted 'Add booking' page looks like below.
 
@@ -26,6 +30,8 @@ You will click the 'Add' button. If 'Add Directly' is ticked, it will silently a
 If the 'Add Directly' is not ticked, it will take you to the Calendar app where all the information you just specified will be populated in an event creation page. One major thing is you need to make sure the proper business calendar is being selected. Apart from that, you usually don't need to change or add anything, unless required (for instance, to add a note or something). Then you click 'Save' button at the top. The Calendar event is just created.
 
 ![calendar](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/72d1ef9c-9f54-4071-aa4e-78b6a8a43f1d)
+
+# Reminders List
 
 Once a new event is added, you switch back to the Booking SMS Reminder app (if you are in the Calendar app). You click the 'Back to Main' button to get back to the main page. And if valid appointment events are created, again, i.e. 
 * Title started with the name of a client that is in the Contact of the business google account.
@@ -47,3 +53,18 @@ Then if you click 'Send Selected' button, all the checked messages will be insta
 If the messages are sent successfully, you can open up the Message app and check and you will see the messages were sent to the recipients as expected.
 
 The app has a mechanism to not send the same reminder SMS to the same recipient twice. So, once SMS is sent, with the appointment event remaining there, when you check the reminder list, you will see the reminder item for that event marked as 'Already sent' and uncheckable (above example). This prevents the clients from receiving duplicate messages. If you really want to send another message to the same recipient, unfortunately you have to SMS them manually.
+
+You can also select reminders and click 'Dismiss Selected' to dismiss them (e.g. If they were already sent on a different device, or the client doesn't need to be reminded etc.) Once they are dismissed, they will be shown as dismissed in the Reminder List and greyed out.
+
+# Settings Page
+
+Clicking the 'Settings' button on the Main page takes you to the Settings page.
+
+![settings](https://github.com/user-attachments/assets/d74d7018-5dbe-44d0-aaec-cc7e26855690)
+
+Here, you can configure the time of each day when you want to get notified from the app to run the review and sending of the reminders. The app usually will only push a notification if there are reminders to attend to.
+
+You can also customize the organization name and the staffer name that appear in the reminder.
+
+And at the bottom, you can reset (delete) the two files that log the reminders that have been sent and the reminders that have been dismissed. So, for instance, if you reset the Sent Reminders Log, then all the sent reminders that are greyed out in the Reminders List will then become enabled, selectable and send-able again.
+
