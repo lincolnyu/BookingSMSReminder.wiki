@@ -7,3 +7,5 @@ For the time being, this wiki contains only the following user instructions for 
 [[How to Use the App (Version 1.2)]]
 
 [[How to Use the App (Version 1.5)]]
+
+[[Privacy Policy]]
