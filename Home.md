@@ -1,4 +1,4 @@
-Welcome to the BookingSMSReminder wiki!
+Welcome to the Booking SMS Reminder wiki!
 
 For the time being, this wiki contains only the following user instructions for end users.
 
