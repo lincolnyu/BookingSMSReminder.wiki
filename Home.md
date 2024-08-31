@@ -10,4 +10,6 @@ Booking SMS Reminder is an Android app designed to streamline appointment manage
 
 [[How to Use the App (Version 1.5)]]
 
+[[How to Use the App (Version 1.6)]]
+
 [[Privacy Policy]]
