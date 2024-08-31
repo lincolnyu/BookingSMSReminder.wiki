@@ -60,11 +60,23 @@ You can also select reminders and click 'Dismiss Selected' to dismiss them (e.g.
 
 Clicking the 'Settings' button on the Main page takes you to the Settings page.
 
-![settings](https://github.com/user-attachments/assets/d74d7018-5dbe-44d0-aaec-cc7e26855690)
+![Screenshot_20240901-015105](https://github.com/user-attachments/assets/4503ca3f-bbf4-466a-a41a-c91837f5d48a)  ![Screenshot_20240901-015115](https://github.com/user-attachments/assets/fafbc6d8-bf8a-4a71-846d-42b707953c13)
 
-Here, you can configure the time of each day when you want to get notified from the app to run the review and sending of the reminders. The app usually will only push a notification if there are reminders to attend to.
+Here, you can configure a few parameters for the app
+* Daily Notification Time: The time of each day when you want to get notified from the app to run the review and sending of the reminders. The app usually will only push a notification if there are reminders to attend to.
+* Reminder Lead Time in Number of Days:
+* Consultant/Practitioner Name: Staffer name to appear in the reminder sent to the client.
+* Organization Name: Organization name to appear in the reminder sent to the client.
+* Organization Phone: Organization phone number to appear in the reminder sent to the client.
+* Message Template:
+* Contacts Account Name:
+* Calendar Account Name:
+* Event Title Format:
+* App Added Event Title Format:
 
-You can also customize the organization name and the staffer name that appear in the reminder.
+
+
+
 
 And at the bottom, you can reset (delete) the two files that log the reminders that have been sent and the reminders that have been dismissed. So, for instance, if you reset the Sent Reminders Log, then all the sent reminders that are greyed out in the Reminders List will then become enabled, selectable and send-able again.
 
