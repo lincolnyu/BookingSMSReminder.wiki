@@ -70,7 +70,7 @@ Here, you can configure a few parameters for the app
 * Organization Name: Organization name to appear in the reminder sent to client.
 * Organization Phone: Organization phone number to appear in the reminder sent to the client.
 * Message Template: A template for the reminder message sent to the client. The image gives an example. Items quoted with pointed brackets are placeholders. `<time>` is to be replaced by the appointment time, `<consultant>` the name of the staffer who will see the client; `<organization>` the name of the organization. `<phone>` the phone number for the client to call for inquires or rescheduling.
-* Contacts Account Name: The name of the Contacts account. Usually, it is the Gmail account used (an account for the business for instance, same below) for the Contacts.
+* Contacts Account Name: The name of the Contacts account. Usually, it is the Gmail account used (the account for business use mentioned at beginning of this article, same below) for the Contacts.
 * Calendar Account Name: The name of the Contacts account. Usually, it is the Gmail account used for the Calendar.
 * Calendar Display Name: The name of the Contacts account. Usually, it is the same Gmail account for the Calendar, if it is the main calendar within the account.
 * Event Title Format: The title of the Calendar event for this app to pick up as appointment and extract client name from. It is a [Regular Expression](https://en.wikipedia.org/wiki/Regular_expression) with `<client>` matching client name.
