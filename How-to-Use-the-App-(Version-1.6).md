@@ -27,7 +27,8 @@ Then you can specify the date, time, and duration of the appointment, which is s
 
 You will click the 'Add' button. If 'Add Directly' is ticked, it will silently add the event to the Calendar, and you can verify that later (It may take a while for it to show in the Calendar app. But it should be almost instantly added to the calendar so the Reminders List will be updated if the event incurs a reminder).
 
-If the 'Add Directly' is not ticked, it will take you to the Calendar app where all the information you just specified will be populated in an event creation page. One major thing is you need to make sure the proper business calendar is being selected. Apart from that, you usually don't need to change or add anything, unless required (for instance, to add a note or something). Then you click 'Save' button at the top. The Calendar event is just created.
+If the 'Add Directly' is not ticked, it will take you to the Calendar app where all the information you just specified will be populated in an event creation page. One main thing to make sure is the proper business calendar is being selected (Calendar account name and title name need to be specified 
+as detailed in ([Settings Page](https://github.com/lincolnyu/BookingSMSReminder/wiki/How-to-Use-the-App-(Version-1.6)#settings-page)). Apart from that, you usually don't need to change or add anything, unless required (for instance, to add a note or something). Especially, the event title is automatically generated based on the 'App Generated Event Title' field in the settings. Normally don't change it or the event won't be picked up by the app later for reminder. Then you click 'Save' button at the top. The Calendar event is just created.
 
 ![calendar](https://github.com/lincolnyu/BookingSMSReminder/assets/1314670/72d1ef9c-9f54-4071-aa4e-78b6a8a43f1d)
 
