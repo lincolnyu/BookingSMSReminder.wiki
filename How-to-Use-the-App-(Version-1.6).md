@@ -19,7 +19,7 @@ The Main page looks like this. Notice there is a few existing items in the Remin
 
 # Add Booking
 
-You then can click the 'Add booking' button to add an appointment event. Or you can choose to manually add the event in the Calendar app and then it's your job to make sure the event title is conformant. The uncompleted 'Add booking' page looks like below.
+You then can click the 'Add booking' button to add an appointment event. Or you can choose to manually add the event in the Calendar app and then it's your job to make sure the event title conforms with Event Title Format or App Generated Event Title in the settings page (See [Settings Page](https://github.com/lincolnyu/BookingSMSReminder/wiki/How-to-Use-the-App-(Version-1.6)#settings-page)). The uncompleted 'Add booking' page looks like below.
 
 ![add-booking](https://github.com/user-attachments/assets/f41dc531-04ef-4594-b601-3f5dac59b00c)
 
