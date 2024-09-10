@@ -1,0 +1,5 @@
+The app sends reminder SMS messages to clients on your behalf, based on the information in the Calendar and the Contacts of your choice, and according to the configuration you set up for the app. It is your responsibility to ensure that the configuration and provided information are correct.
+
+Please note that there is no guarantee that the app is free of bugs or will always behave as expected. There may be unexpected edge cases in the settings that could lead to unforeseen behavior of the app. This unexpected behavior may result in consequences including, but not limited to, unsolicited messages being sent to clients or missing reminder messages that should have been sent to clients. These issues may lead to business losses.
+
+Therefore, use the app with discretion and due diligence. The maker of the app disclaims any responsibility for any consequences caused by the use of the app.
